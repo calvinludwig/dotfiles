@@ -10,3 +10,8 @@ tmux/plugins
 
 # Orca installs and regenerates its own OpenCode plugins
 .config/opencode/plugins/
+
+# Claude skills: app-synced copies and skill-creator eval scratch are machine-local
+.claude/skills/synced/
+.claude/skills/*-workspace/
+__pycache__/

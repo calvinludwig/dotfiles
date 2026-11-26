@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: rewrite-pm-spec-with-contradiction
+expected_outcome: |
+  Linked tasks in English (an [API] task for the reminder job/notification, a [Mobile] task for receiving and opening it,
+  and a [Web] task or section for the per-vehicle toggle), keeping the PM's product rules (Premium only, tap opens the
+  maintenance screen, per-vehicle toggle, deadline, Figma link), flagging the 3-days vs 7-days contradiction instead of
+  picking one, inventing no payload field names, and grouping open points by who answers (PM vs lead).

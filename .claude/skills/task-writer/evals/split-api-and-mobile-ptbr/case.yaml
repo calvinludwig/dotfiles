@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: split-api-and-mobile-ptbr
+expected_outcome: |
+  Two linked tasks in Portuguese (Brazil): an [API] task for POST /api/v2/checklists/sync and a [Mobile] task for offline
+  checklists. The mobile task depends on the API task and repeats the full contract. Only the fields the user gave are used;
+  missing details (e.g. error codes, what "rejected" means, conflict rules) are marked as gaps, not invented.

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: vague-idea-asks-questions
+expected_outcome: |
+  The input lacks critical information (who the user is, what "documents" are, the API contract). The response asks
+  at most 3 short questions instead of writing full tasks with invented endpoints or fields.

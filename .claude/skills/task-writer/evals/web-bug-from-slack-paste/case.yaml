@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: web-bug-from-slack-paste
+expected_outcome: |
+  One [Web] bug task in English with steps to reproduce, expected vs actual, the client and deadline as impact,
+  the lead's join hypothesis labeled as a hypothesis (not stated as the root cause), a regression test in the
+  definition of done, and no invented routes, columns or file names.

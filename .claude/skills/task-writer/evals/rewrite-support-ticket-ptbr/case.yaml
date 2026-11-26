@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: rewrite-support-ticket-ptbr
+expected_outcome: |
+  One [Mobile] (or [API] if justified) bug task in Portuguese that keeps every fact from the ticket (Zendesk #4821, Camila,
+  Agropecuária Boa Vista, Jorge Pereira, Android, 3.4.1, screenshot, reinstall already tried, other drivers fine), treats
+  "clear the cache from the server" as support's suggestion rather than the fix, marks the vague "às vezes" and missing steps
+  as gaps, groups open points by who answers (support vs lead), and lists what changed from the original.
