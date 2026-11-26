@@ -1,64 +1,15 @@
 {
-  "completion_detail_alignment": "left",
-  "agent_servers": {
-    "codex-acp": {
-      "type": "registry"
-    }
-  },
-  "icon_theme": "Catppuccin Latte",
-  "agent_buffer_font_size": 24.0,
-  "agent_ui_font_size": 20.0,
-  "buffer_font_family": "IBM Plex Mono",
-  "outline_panel": {
-    "dock": "left"
-  },
-  "collaboration_panel": {
-    "dock": "left"
-  },
-  "git_panel": {
-    "dock": "left"
-  },
-  "languages": {
-    "PHP": {
-      "language_servers": ["php-lsp"]
-    }
-  },
-  "lsp": {
-    "php-lsp": {
-      "binary": {
-        "path": "php-lsp"
-      }
-    }
-  },
-  "disable_ai": false,
-  "agent": {
-    "dock": "right",
+  "cli_default_open_behavior": "existing_window",
+  "disable_ai": true,
+  "icon_theme": {
+    "dark": "Catppuccin Frappé",
+    "light": "Catppuccin Latte",
+    "mode": "system"
   },
   "base_keymap": "VSCode",
-  "buffer_font_size": 22,
   "format_on_save": "off",
-  "indent_guides": {
-    "enabled": false
-  },
-  "project_panel": {
-    "dock": "left",
-    "auto_fold_dirs": false,
-    "indent_guides": {
-      "show": "never"
-    },
-    "indent_size": 20
-  },
-  "scrollbar": {
-    "axes": {
-      "horizontal": false,
-      "vertical": false
-    }
-  },
   "terminal": {
-    "cursor_shape": "underline",
     "font_family": "IBM Plex Mono",
-    "font_size": 20,
-    "line_height": "standard"
   },
   "theme": {
     "mode": "system",
@@ -66,7 +17,6 @@
     "dark": "Catppuccin Frappé"
   },
   "ui_font_family": "IBM Plex Sans",
-  "ui_font_size": 20.0,
   "vim": {
     "toggle_relative_line_numbers": true,
     "use_system_clipboard": "always"
